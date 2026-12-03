@@ -1,0 +1,81 @@
+{
+  "meta": {"lang": "de", "locale": "de_DE", "label": "Deutsch"},
+  "nav": ["Funktionen", "Support", "Datenschutz"],
+  "language_label": "Sprache",
+  "cta": "Im App Store laden",
+  "cta_soon": "Demnächst im App Store",
+  "cta_support": "Zum Support",
+  "requirements": "Für iPhone. Erfordert iOS 18 oder neuer.",
+  "screenshots_label": "Screenshots",
+  "shots": {
+    "home": "Der erste Bildschirm von NB Cleaner: wie voll das iPhone ist und die Bitte um Zugriff auf Fotos",
+    "tools": "Der Tab „Tools“: Videos komprimieren, Live Photos, Kontakte, Kalender, privater Tresor, Gerät und Speedtest"
+  },
+  "foot_rights": "© 2026 hiimobapps",
+  "foot_contact": "Kontakt",
+  "updated_label": "Zuletzt aktualisiert:",
+  "privacy_title": "Datenschutzerklärung",
+  "privacy_desc": "NB Cleaner analysiert deine Fotos, Videos, Kontakte und Kalender auf deinem iPhone. Nichts wird hochgeladen, und es gibt weder Accounts noch Werbung oder Tracking.",
+  "privacy": [
+    ["Zusammenfassung", [
+      "NB Cleaner wird von hiimobapps veröffentlicht. Alles, was die App sich ansieht, wird auf deinem iPhone analysiert. Die App hat keinen eigenen Server, keine Accounts, keine Werbung, kein Tracking und keine Analysedienste von Drittanbietern, und sie erhebt keine personenbezogenen Daten."
+    ]],
+    ["Fotos und Videos", [
+      "Mit deiner Erlaubnis liest NB Cleaner deine Fotomediathek, um Duplikate, ähnliche und unscharfe Fotos, Bildschirmfotos, Bildschirmaufnahmen, Serien, Live Photos und große Videos zu finden. Die Analyse läuft auf deinem Gerät, die Ergebnisse bleiben im lokalen Speicher der App, und deine Fotos und Videos werden nie hochgeladen.",
+      "Wenn du nur Zugriff auf ausgewählte Fotos erlaubst, werden nur diese gescannt. Es wird nichts gelöscht, bevor du es auswählst und iOS deine Bestätigung einholt. Komprimierte Videos und umgewandelte Fotos werden wieder in deiner Mediathek gesichert."
+    ]],
+    ["Kontakte, Kalender und Erinnerungen", [
+      "Wenn du diese Tools verwendest und den Zugriff erlaubst, liest NB Cleaner deine Kontakte, um Duplikate zu finden, die du zusammenführen kannst, sowie deine Kalender und Erinnerungen, um vergangene Ereignisse und erledigte Erinnerungen zu finden, die du löschen kannst. Das geschieht auf deinem Gerät. Bevor Kontakte zusammengeführt werden, wird ein Backup im lokalen Speicher der App gesichert; es bleibt auf deinem iPhone, solange du es nicht selbst teilst."
+    ]],
+    ["Privater Tresor", [
+      "Fotos und Videos, die du zum Tresor hinzufügst, werden in den eigenen Speicher von NB Cleaner auf deinem iPhone kopiert und erst nach Eingabe deines Codes oder per Face ID oder Touch ID angezeigt. iOS verschlüsselt diese Dateien, solange dein iPhone gesperrt ist. Der Code verlässt dein Gerät nie, und wir können ihn nicht wiederherstellen.",
+      "Wie andere App-Daten können Objekte im Tresor in Geräte-Backups enthalten sein, die du über Apple erstellst."
+    ]],
+    ["Speedtest", [
+      "Abgesehen von Käufen, die Apple abwickelt, ist der Speedtest die einzige Funktion, die eine Verbindung zum Internet herstellt. Wenn du einen Test startest, tauscht die App Fülldaten mit den Speedtest-Servern von Cloudflare aus. Cloudflare sieht dabei deine IP-Adresse, wie jede Website auch. Inhalte von deinem iPhone werden nicht übertragen, und es wird keine Verbindung hergestellt, solange du keinen Test startest."
+    ]],
+    ["Käufe", [
+      "Käufe, Abos und Wiederherstellungen werden von Apple über den App Store abgewickelt. NB Cleaner erhält nur den bestätigten Status deines Kaufs und sieht deine Zahlungsdaten nie.",
+      "Um die Tageslimits der kostenlosen Version anzuwenden, speichert die App einen Nutzungszähler im Schlüsselbund deines Geräts. Er enthält keine personenbezogenen Daten und wird nirgendwohin gesendet."
+    ]],
+    ["Widget", [
+      "Das Speicher-Widget zeigt Werte, die die App auf deinem Gerät für das Widget sichert: wie voll dein iPhone ist und wie viel freigegeben werden kann. Sie werden nirgendwohin gesendet."
+    ]],
+    ["Berechtigungen", [
+      "NB Cleaner fragt auf dem ersten Bildschirm nach dem Zugriff auf Fotos und nach Kontakten, Kalendern, Erinnerungen und Face ID nur in dem Tool, das sie braucht. Du kannst das jederzeit in der App „Einstellungen“ ändern. Die App fragt nicht nach Zugriff auf Standort, Mikrofon, Kamera oder Werbe-Tracking."
+    ]],
+    ["Aufbewahrung und Löschung", [
+      "Scan-Ergebnisse, Einstellungen, Kontakt-Backups und Tresor-Objekte liegen im Speicher der App auf deinem iPhone. Wenn du die App löschst, werden sie entfernt. Wir haben keine Daten über dich, es gibt also nichts, was wir exportieren oder löschen könnten."
+    ]],
+    ["Kinder", [
+      "NB Cleaner erhebt wissentlich keine Informationen von irgendjemandem, auch nicht von Kindern."
+    ]],
+    ["Kontakt", [
+      "Wenn du uns eine E-Mail schreibst, verwenden wir deine Nachricht nur, um dir zu antworten, und du kannst uns jederzeit bitten, sie zu löschen. Kontakt: {email}."
+    ]],
+    ["Änderungen", [
+      "Wenn sich diese Erklärung ändert, wird die aktualisierte Fassung mit neuem Datum auf dieser Seite veröffentlicht. Bei Abweichungen zwischen den Übersetzungen ist die englische Fassung maßgeblich."
+    ]]
+  ],
+  "support_title": "Support",
+  "support_desc": "Hilfe zu NB Cleaner: Fotos löschen, Abos und Käufe, der private Tresor und wie du uns erreichst.",
+  "support": {
+    "intro": "Fragen, Probleme oder Ideen? Schreib uns eine E-Mail, wir antworten dir. Wenn etwas nicht funktioniert, nenne uns bitte dein iPhone-Modell und deine iOS-Version.",
+    "email_label": "E-Mail",
+    "faq_title": "Häufige Fragen",
+    "reqs_title": "Voraussetzungen",
+    "reqs": "iPhone mit iOS 18 oder neuer. Die App ist auf Englisch, Chinesisch (vereinfacht), Chinesisch (traditionell), Japanisch, Koreanisch, Deutsch, Französisch, Spanisch und Portugiesisch (Brasilien) verfügbar."
+  },
+  "faq": [
+    ["Ich habe Fotos gelöscht, aber mein Speicher hat sich nicht verändert.", "Gelöschte Fotos und Videos landen in der App „Fotos“ unter „Zuletzt gelöscht“, wo iOS sie 30 Tage aufbewahrt. Um den Speicherplatz sofort freizugeben, öffne „Fotos → Zuletzt gelöscht“ und wähle „Alle löschen“."],
+    ["Kann NB Cleaner etwas löschen, ohne mich zu fragen?", "Nein. Es wird nichts entfernt, bevor du es auswählst und im iOS-Dialog bestätigst. Favoriten und bearbeitete Fotos werden nie automatisch ausgewählt."],
+    ["Ich nutze iCloud-Fotos. Was passiert, wenn ich ein Foto lösche?", "Es wird auf allen deinen Geräten aus iCloud-Fotos entfernt, genau so, als hättest du es in der App „Fotos“ gelöscht, und bleibt 30 Tage in „Zuletzt gelöscht“."],
+    ["Warum sieht die App nur einen Teil meiner Fotos?", "Du hast nur Zugriff auf ausgewählte Fotos erlaubt. Tippe im Tab „Bereinigen“ auf „Alle erlauben“ oder ändere den Fotozugriff für NB Cleaner in der App „Einstellungen“."],
+    ["Was ist kostenlos, und was bringt Pro?", "Die kostenlose Version enthält ein Tageskontingent an Löschungen, Videokomprimierungen und Kontaktzusammenführungen sowie eine begrenzte Anzahl von Objekten im Tresor. Wenn du ein Limit erreichst, zeigt die App, was heute noch kostenlos ist. NB Cleaner Pro hebt die Limits auf."],
+    ["Wie kündige ich ein Abo?", "Öffne auf deinem iPhone „Einstellungen → Apple Account → Abonnements“ und kündige spätestens 24 Stunden vor Ende des laufenden Zeitraums. Das Löschen der App kündigt kein Abo."],
+    ["Wie stelle ich meinen Kauf wieder her?", "Öffne die Einstellungen in NB Cleaner (das Zahnrad im Tab „Bereinigen“) und tippe auf „Käufe wiederherstellen“. Verwende denselben Apple Account wie beim Kauf."],
+    ["Ich habe meinen Tresor-Code vergessen.", "Der Code verlässt dein iPhone nie, und wir können ihn weder wiederherstellen noch zurücksetzen. Wenn dein iPhone Face ID oder Touch ID hat, kannst du den Tresor weiterhin damit entsperren und deine Objekte wieder in „Fotos“ sichern."],
+    ["Warum fehlen manche Videos unter „Videos komprimieren“?", "Videos erscheinen, sobald ihre Größe ermittelt wurde. Slo-Mo-Videos, Videos im Kinomodus und räumliche Videos sind nicht dabei, und ein Video, das noch aus iCloud geladen wird, kann noch nicht komprimiert werden."],
+    ["Macht NB Cleaner mein iPhone schneller oder gibt Arbeitsspeicher frei?", "Nein. iOS verwaltet den Arbeitsspeicher selbst, deshalb bietet NB Cleaner weder RAM-Booster noch „Datenmüll“-Scans oder Batteriesparer. Die App gibt Speicherplatz frei, indem sie dir hilft, Fotos, Videos und andere Objekte zu entfernen, die du nicht mehr brauchst."]
+  ]
+}

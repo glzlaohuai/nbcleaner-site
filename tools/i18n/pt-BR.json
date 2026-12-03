@@ -1,0 +1,81 @@
+{
+  "meta": {"lang": "pt-BR", "locale": "pt_BR", "label": "Português (Brasil)"},
+  "nav": ["Recursos", "Suporte", "Privacidade"],
+  "language_label": "Idioma",
+  "cta": "Baixar na App Store",
+  "cta_soon": "Em breve na App Store",
+  "cta_support": "Obter suporte",
+  "requirements": "Para iPhone. Requer o iOS 18 ou posterior.",
+  "screenshots_label": "Capturas de tela",
+  "shots": {
+    "home": "A primeira tela do NB Cleaner: quanto do armazenamento do iPhone está em uso e o pedido de acesso às fotos",
+    "tools": "A aba Ferramentas: comprimir vídeos, Live Photos, contatos, calendário, cofre privado, dispositivo e teste de velocidade"
+  },
+  "foot_rights": "© 2026 hiimobapps",
+  "foot_contact": "Contato",
+  "updated_label": "Última atualização:",
+  "privacy_title": "Política de Privacidade",
+  "privacy_desc": "O NB Cleaner analisa suas fotos, vídeos, contatos e calendários no seu iPhone. Nada é enviado, e não há contas, anúncios nem rastreamento.",
+  "privacy": [
+    ["Resumo", [
+      "O NB Cleaner é publicado pela hiimobapps. Tudo o que o app examina é analisado no seu iPhone. O app não tem servidor próprio, contas, publicidade, rastreamento nem ferramentas de análise de terceiros, e não coleta dados pessoais."
+    ]],
+    ["Fotos e vídeos", [
+      "Com a sua permissão, o NB Cleaner lê sua fototeca para encontrar duplicatas, fotos similares e desfocadas, capturas de tela, gravações de tela, rajadas, Live Photos e vídeos grandes. A análise é feita no seu dispositivo, os resultados ficam apenas no armazenamento local do app, e suas fotos e vídeos nunca são enviados.",
+      "Se você permitir o acesso apenas às fotos selecionadas, só elas são analisadas. Nada é apagado até que você escolha e o iOS peça sua confirmação. Os vídeos comprimidos e as fotos convertidas são salvos de volta na sua fototeca."
+    ]],
+    ["Contatos, calendários e lembretes", [
+      "Se você usar essas ferramentas e permitir o acesso, o NB Cleaner lê seus contatos para encontrar duplicatas que você pode combinar, e seus calendários e lembretes para encontrar eventos passados e lembretes concluídos que você pode remover. Isso acontece no seu dispositivo. Antes de combinar contatos, um backup é salvo no armazenamento local do app; ele permanece no seu iPhone, a menos que você mesmo o compartilhe."
+    ]],
+    ["Cofre Privado", [
+      "As fotos e os vídeos que você adiciona ao cofre são copiados para o armazenamento do próprio NB Cleaner no seu iPhone e só são exibidos depois do seu código, do Face ID ou do Touch ID. O iOS criptografa esses arquivos enquanto o iPhone está bloqueado. O código nunca sai do seu dispositivo, e não temos como recuperá-lo.",
+      "Assim como outros dados de apps, os itens do cofre podem ser incluídos nos backups do dispositivo que você faz por meio da Apple."
+    ]],
+    ["Teste de velocidade", [
+      "Além das compras, que são processadas pela Apple, o teste de velocidade é o único recurso que se conecta à internet. Quando você inicia um teste, o app troca dados de preenchimento com os servidores de teste de velocidade da Cloudflare, que vê seu endereço IP como qualquer site veria. Nada do seu iPhone é incluído, e nenhuma conexão é feita se você não iniciar um teste."
+    ]],
+    ["Compras", [
+      "Compras, assinaturas e restaurações são processadas pela Apple por meio da App Store. O NB Cleaner recebe apenas o status verificado da sua compra e nunca vê seus dados de pagamento.",
+      "Para aplicar os limites diários do plano gratuito, o app mantém um contador de uso nas chaves do seu dispositivo. Ele não contém dados pessoais e não é enviado a lugar nenhum."
+    ]],
+    ["Widget", [
+      "O widget de armazenamento mostra números que o app salva no seu dispositivo para o widget ler: quanto do armazenamento do iPhone está em uso e quanto pode ser liberado. Eles não são enviados a lugar nenhum."
+    ]],
+    ["Permissões", [
+      "O NB Cleaner pede acesso ao Fotos na primeira tela, e a Contatos, Calendários, Lembretes e Face ID apenas dentro da ferramenta que precisa deles. Você pode alterar essas permissões quando quiser no app Ajustes. O app não pede acesso à localização, ao microfone, à câmera nem ao rastreamento para publicidade."
+    ]],
+    ["Retenção e exclusão de dados", [
+      "Os resultados da análise, os ajustes, os backups de contatos e os itens do cofre ficam guardados no armazenamento do app no seu iPhone. Apagar o app remove tudo isso. Não temos nenhum dado sobre você, portanto não há nada que possamos exportar ou excluir."
+    ]],
+    ["Crianças", [
+      "O NB Cleaner não coleta intencionalmente informações de ninguém, inclusive de crianças."
+    ]],
+    ["Fale conosco", [
+      "Se você nos enviar um e-mail, usaremos sua mensagem apenas para responder, e você pode pedir que ela seja apagada a qualquer momento. Contato: {email}."
+    ]],
+    ["Alterações", [
+      "Se esta política mudar, a versão atualizada será publicada nesta página com uma nova data. Em caso de divergência entre as traduções, prevalece a versão em inglês."
+    ]]
+  ],
+  "support_title": "Suporte",
+  "support_desc": "Ajuda com o NB Cleaner: apagar fotos, assinaturas e compras, o cofre privado e como falar conosco.",
+  "support": {
+    "intro": "Dúvidas, problemas ou ideias? Envie um e-mail e nós responderemos. Se algo não estiver funcionando, informe o modelo do seu iPhone e a versão do iOS.",
+    "email_label": "E-mail",
+    "faq_title": "Perguntas frequentes",
+    "reqs_title": "Requisitos",
+    "reqs": "iPhone com iOS 18 ou posterior. O app está disponível em inglês, chinês simplificado, chinês tradicional, japonês, coreano, alemão, francês, espanhol e português (Brasil)."
+  },
+  "faq": [
+    ["Apaguei fotos, mas meu armazenamento não mudou.", "As fotos e os vídeos apagados vão para o álbum Apagados do app Fotos, onde o iOS os mantém por 30 dias. Para recuperar o espaço agora, abra Fotos → Apagados e escolha Apagar Tudo."],
+    ["O NB Cleaner pode apagar algo sem me perguntar?", "Não. Nada é removido até que você selecione e confirme na caixa de diálogo do iOS. Fotos favoritas e editadas nunca são selecionadas automaticamente."],
+    ["Uso as Fotos do iCloud. O que acontece quando apago uma foto?", "Ela é removida das Fotos do iCloud em todos os seus dispositivos, exatamente como se você a tivesse apagado no app Fotos, e fica no álbum Apagados por 30 dias."],
+    ["Por que o app só vê algumas das minhas fotos?", "Porque você permitiu o acesso apenas às fotos selecionadas. Toque em “Permitir Todas” na aba Limpar ou altere o acesso do NB Cleaner às fotos no app Ajustes."],
+    ["O que é gratuito e o que o Pro acrescenta?", "O plano gratuito inclui uma cota diária de exclusões, compressões de vídeo e combinações de contatos, além de um número limitado de itens no cofre. Quando você atinge um limite, o app mostra o que ainda é gratuito hoje. O NB Cleaner Pro remove os limites."],
+    ["Como cancelo uma assinatura?", "No iPhone, abra Ajustes → Conta Apple → Assinaturas e cancele pelo menos 24 horas antes do fim do período atual. Apagar o app não cancela a assinatura."],
+    ["Como restauro minha compra?", "Abra os ajustes do NB Cleaner (a engrenagem na aba Limpar) e toque em “Restaurar Compras”. Use a mesma Conta Apple com a qual você comprou."],
+    ["Esqueci o código do meu cofre.", "O código nunca sai do seu iPhone, e não temos como recuperá-lo nem redefini-lo. Se o seu iPhone tiver Face ID ou Touch ID, você ainda pode desbloquear o cofre com ele e salvar seus itens de volta no Fotos."],
+    ["Por que alguns vídeos não aparecem em “Comprimir Vídeos”?", "Os vídeos aparecem depois que o tamanho deles é medido. Vídeos em câmera lenta, em modo Cinema e espaciais não são incluídos, e um vídeo que ainda está sendo baixado do iCloud ainda não pode ser comprimido."],
+    ["O NB Cleaner deixa meu iPhone mais rápido ou libera memória?", "Não. O iOS gerencia a memória por conta própria, por isso o NB Cleaner não oferece acelerador de memória, verificação de “arquivos inúteis” nem economizador de bateria. Ele libera armazenamento ajudando você a remover fotos, vídeos e outros itens de que não precisa mais."]
+  ]
+}

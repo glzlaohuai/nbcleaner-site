@@ -1,0 +1,81 @@
+{
+  "meta": {"lang": "en", "locale": "en_US", "label": "English"},
+  "nav": ["Features", "Support", "Privacy"],
+  "language_label": "Language",
+  "cta": "Download on the App Store",
+  "cta_soon": "Coming soon on the App Store",
+  "cta_support": "Get support",
+  "requirements": "For iPhone. Requires iOS 18 or later.",
+  "screenshots_label": "Screenshots",
+  "shots": {
+    "home": "The first screen of NB Cleaner: how full the iPhone is, and the request for photo access",
+    "tools": "The Tools tab: compress videos, Live Photos, contacts, calendar, private vault, device and speed test"
+  },
+  "foot_rights": "© 2026 hiimobapps",
+  "foot_contact": "Contact",
+  "updated_label": "Last updated:",
+  "privacy_title": "Privacy Policy",
+  "privacy_desc": "NB Cleaner analyses your photos, videos, contacts and calendars on your iPhone. Nothing is uploaded, and there are no accounts, ads or tracking.",
+  "privacy": [
+    ["Summary", [
+      "NB Cleaner is published by hiimobapps. Everything the app looks at is analysed on your iPhone. The app has no server of its own, no accounts, no advertising, no tracking and no third-party analytics, and it does not collect personal data."
+    ]],
+    ["Photos and videos", [
+      "With your permission, NB Cleaner reads your photo library to find duplicates, similar and blurry photos, screenshots, screen recordings, bursts, Live Photos and large videos. The analysis runs on your device, its results are kept only in the app’s local storage, and your photos and videos are never uploaded.",
+      "If you allow access to selected photos only, only those are scanned. Nothing is deleted until you choose it and iOS asks you to confirm. Compressed videos and converted photos are saved back to your library."
+    ]],
+    ["Contacts, calendars and reminders", [
+      "If you use these tools and allow access, NB Cleaner reads your contacts to find duplicates you can merge, and your calendars and reminders to find past events and completed reminders you can remove. This happens on your device. Before contacts are merged, a backup copy is saved in the app’s local storage; it stays on your iPhone unless you share it yourself."
+    ]],
+    ["Private Vault", [
+      "Photos and videos you add to the vault are copied into NB Cleaner’s own storage on your iPhone and shown only after your passcode, Face ID or Touch ID. iOS encrypts these files while your iPhone is locked. The passcode never leaves your device, and we cannot recover it.",
+      "Like other app data, vault items may be included in device backups you make through Apple."
+    ]],
+    ["Speed test", [
+      "Apart from purchases, which Apple handles, the speed test is the only feature that connects to the internet. When you start a test, the app exchanges filler data with Cloudflare’s speed test servers, and Cloudflare sees your IP address as any website would. Nothing from your iPhone is included, and no connection is made unless you start a test."
+    ]],
+    ["Purchases", [
+      "Purchases, subscriptions and restores are handled by Apple through the App Store. NB Cleaner receives only the verified status of your purchase and never sees your payment details.",
+      "To apply the free plan’s daily limits, the app keeps a usage counter in the keychain of your device. It contains no personal data and is not sent anywhere."
+    ]],
+    ["Widget", [
+      "The storage widget shows figures that the app saves on your device for the widget to read: how full your iPhone is and how much can be freed. They are not sent anywhere."
+    ]],
+    ["Permissions", [
+      "NB Cleaner asks for Photos access on its first screen, and for Contacts, Calendars, Reminders and Face ID only inside the tool that needs them. You can change these at any time in the Settings app. The app does not request location, microphone, camera or advertising-tracking access."
+    ]],
+    ["Keeping and deleting data", [
+      "Scan results, settings, contact backups and vault items are kept in the app’s storage on your iPhone. Deleting the app removes them. We hold no data about you, so there is nothing for us to export or delete."
+    ]],
+    ["Children", [
+      "NB Cleaner does not knowingly collect information from anyone, including children."
+    ]],
+    ["Contacting us", [
+      "If you email us, we use your message only to reply, and you can ask us to delete it at any time. Contact: {email}."
+    ]],
+    ["Changes", [
+      "If this policy changes, the updated version will be posted on this page with a new date. If translations differ, the English version prevails."
+    ]]
+  ],
+  "support_title": "Support",
+  "support_desc": "Help with NB Cleaner: deleting photos, subscriptions and purchases, the private vault, and how to contact us.",
+  "support": {
+    "intro": "Questions, problems or ideas? Email us and we will reply. If something is not working, tell us your iPhone model and iOS version.",
+    "email_label": "Email",
+    "faq_title": "Common questions",
+    "reqs_title": "Requirements",
+    "reqs": "iPhone with iOS 18 or later. The app is available in English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish and Portuguese (Brazil)."
+  },
+  "faq": [
+    ["I deleted photos, but my storage did not change.", "Deleted photos and videos are moved to Recently Deleted in the Photos app, where iOS keeps them for 30 days. To get the space back right away, open Photos → Recently Deleted and choose Delete All."],
+    ["Can NB Cleaner delete something without asking me?", "No. Nothing is removed until you select it and confirm in the iOS dialog. Favorites and edited photos are never selected for you."],
+    ["I use iCloud Photos. What happens when I delete a photo?", "It is removed from iCloud Photos on all your devices, exactly as if you had deleted it in the Photos app, and it stays in Recently Deleted for 30 days."],
+    ["Why does the app only see some of my photos?", "You allowed access to selected photos only. Tap Allow All on the Clean tab, or change the Photos access for NB Cleaner in the Settings app."],
+    ["What is free, and what does Pro add?", "The free plan includes a daily allowance of deletions, video compression and contact merges, and a limited number of items in the vault. When you reach a limit, the app shows what is still free today. NB Cleaner Pro removes the limits."],
+    ["How do I cancel a subscription?", "Open Settings → Apple Account → Subscriptions on your iPhone and cancel at least 24 hours before the current period ends. Deleting the app does not cancel a subscription."],
+    ["How do I restore my purchase?", "Open the settings in NB Cleaner (the gear on the Clean tab) and tap Restore Purchases. Use the same Apple Account you bought with."],
+    ["I forgot my vault passcode.", "The passcode never leaves your iPhone, and we cannot recover or reset it. If your iPhone has Face ID or Touch ID, you can still unlock the vault with it and save your items back to Photos."],
+    ["Why are some videos missing from Compress Videos?", "Videos appear once their sizes have been measured. Slow-motion, Cinematic and spatial videos are not included, and a video that is still downloading from iCloud cannot be compressed yet."],
+    ["Does NB Cleaner speed up my iPhone or free memory?", "No. iOS manages memory by itself, so NB Cleaner offers no memory booster, junk-file scan or battery saver. It frees storage by helping you remove photos, videos and other items you no longer need."]
+  ]
+}
